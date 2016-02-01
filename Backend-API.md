@@ -6,8 +6,8 @@ Modifications require API token.
 |------|-------|-------|
 |`missions`|`title` `description` `start_time`||
 |`people`|`name` `title` `photo_url`||
-|`audio_chunks`|`title` `url` `met_start` `met_end`|`channel_id`|
-|`channels`|`title` `description`|`transcript_part_ids` `audio_chunk_ids`|
+|`audio_segments`|`title` `url` `met_start` `met_end`|`channel_id`|
+|`channels`|`title` `description`|`transcript_part_ids` `audio_segment_ids`|
 |`transcript_items`|`text` `met_start` `met_end`|`person_id` `channel_id`|
 |`stories`|`title` `description`|`moment_ids`|
 |`moments`|`title` `description` `met_start` `met_end`|`channel_ids` `story_ids`|
