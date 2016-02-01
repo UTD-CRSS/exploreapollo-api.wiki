@@ -1,4 +1,4 @@
-Modifications require API token.
+List and show are public on all resources except audio_segments. Modifications require API token.
 
 ## Resources
 
