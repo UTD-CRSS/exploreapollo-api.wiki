@@ -1,6 +1,8 @@
-Staging instance at https://hidden-journey-48356.herokuapp.com
+Modifications require API token.
 
-|Resources|Fields|Associations|
+## Resources
+
+|Resource|Fields|Associations|
 |------|-------|-------|
 |`missions`|`title` `description` `start_time`||
 |`people`|`name` `title` `photo_url`||
@@ -10,6 +12,13 @@ Staging instance at https://hidden-journey-48356.herokuapp.com
 |`stories`|`title` `description`|`moment_ids`|
 |`moments`|`title` `description` `met_start` `met_end`|`channel_ids` `story_ids`|
 
+
+
+
+## Staging instance
+https://hidden-journey-48356.herokuapp.com
+token: exploreapollo
+
 ## Examples
 
 #### List Stories
@@ -17,14 +26,14 @@ Staging instance at https://hidden-journey-48356.herokuapp.com
 
 #### Create Story
 ```bash
-curl -H "Content-Type: application/json" -X POST -d \
+curl -H "Content-Type: application/json" -H "Authorization: Token token=exploreapollo" -X POST -d \
 '{"title":"test story","description":"The story", "moment_ids": [1, "alarm-solving"]}' \
 https://hidden-journey-48356.herokuapp.com/api/stories
 ```
 
 #### Update Story
 ```bash
-curl -H "Content-Type: application/json" -X PATCH -d \
+curl -H "Content-Type: application/json" -H "Authorization: Token token=exploreapollo" -X PATCH -d \
 '{"title":"Updated story","description":"The story", "moment_ids": ["alarm-solving"]}' \
 https://hidden-journey-48356.herokuapp.com/api/stories/{story_id}
 ```
