@@ -26,14 +26,14 @@ token: exploreapollo
 
 #### Create Story
 ```bash
-curl -H "Content-Type: application/json" -H "Authorization: Token token=exploreapollo" -X POST -d \
+curl -X POST -H "Content-Type: application/json" -H "Authorization: Token token=exploreapollo" -d \
 '{"title":"test story","description":"The story", "moment_ids": [1, "alarm-solving"]}' \
 https://hidden-journey-48356.herokuapp.com/api/stories
 ```
 
 #### Update Story
 ```bash
-curl -H "Content-Type: application/json" -H "Authorization: Token token=exploreapollo" -X PATCH -d \
+curl -X PATCH -H "Content-Type: application/json" -H "Authorization: Token token=exploreapollo" -d \
 '{"title":"Updated story","description":"The story", "moment_ids": ["alarm-solving"]}' \
 https://hidden-journey-48356.herokuapp.com/api/stories/{story_id}
 ```
