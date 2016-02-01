@@ -1,14 +1,14 @@
 Staging instance at https://hidden-journey-48356.herokuapp.com
 
-|Resources|
-|------|
-|`missions`|
-|`people`|
-|`audio_chunks`|
-|`channels`|
-|`transcript_items`|
-|`stories`|
-|`moments`|
+|Resources|Fields|
+|------|-------|
+|`missions`|`title` `description` `start_time`|
+|`people`|`name` `title` `photo_url`|
+|`audio_chunks`|`title` `url` `met_start` `met_end`|
+|`channels`|`title` `description`|
+|`transcript_items`|`text` `met_start` `met_end`|
+|`stories`|`title` `description`|
+|`moments`|`title` `description` `met_start` `met_end`|
 
 ## Examples
 
