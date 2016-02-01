@@ -1,6 +1,19 @@
-Jason set up a staging instance at https://hidden-journey-48356.herokuapp.com
+Staging instance at https://hidden-journey-48356.herokuapp.com
 
-Example call: https://hidden-journey-48356.herokuapp.com/api/moments
+|Resources|
+|------|
+|`missions`|
+|`people`|
+|`audio_chunks`|
+|`channels`|
+|`transcript_items`|
+|`stories`|
+|`moments`|
+
+## Examples
+
+List Stories
+Example call: `https://hidden-journey-48356.herokuapp.com/api/moments`
 
 Create Story: 
 ```bash
@@ -16,12 +29,3 @@ curl -H "Content-Type: application/json" -X PATCH -d \
 https://hidden-journey-48356.herokuapp.com/api/stories/{story_id}
 ```
 
-|Resources|
-|------|
-|`missions`|
-|`people`|
-|`audio_chunks`|
-|`channels`|
-|`transcript_items`|
-|`stories`|
-|`moments`|
