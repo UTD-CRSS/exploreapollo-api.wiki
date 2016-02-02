@@ -1,4 +1,11 @@
-List and show are public on all resources except audio_segments. Modifications require API token.
+List and show are public on all resources except audio_segments.  
+Modifications require API token.
+
+
+#### Staging instance
+https://hidden-journey-48356.herokuapp.com  
+token: exploreapollo
+
 
 ## Resources
 
@@ -11,13 +18,12 @@ List and show are public on all resources except audio_segments. Modifications r
 |`transcript_items`|`text` `met_start` `met_end`|`person_id` `channel_id`|
 |`stories`|`title` `description`|`moment_ids`|
 |`moments`|`title` `description` `met_start` `met_end`|`channel_ids` `story_ids`|
+|`metrics`|`type` `met_start` `met_end` `data`|`channel_id`|
 
 
 
 
-## Staging instance
-https://hidden-journey-48356.herokuapp.com
-token: exploreapollo
+
 
 ## Examples
 
@@ -38,3 +44,11 @@ curl -X PATCH -H "Content-Type: application/json" -H "Authorization: Token token
 https://hidden-journey-48356.herokuapp.com/api/stories/{story_id}
 ```
 
+### Metrics
+Generic item of measurement during a unit time. A valid metric type is required to create.  
+Types are: `WordCount`
+```
+curl -H "Authorization: Token token=exploreapollo" -H "Content-Type: application/json" -X POST -d \
+'{"type":"WordCount", "met_start":"21123", "met_end":"234532", "data":{"count":123}, "channel_id":"flight"}' \
+https://hidden-journey-48356.herokuapp.com/api/metrics
+```
