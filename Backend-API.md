@@ -46,7 +46,10 @@ https://hidden-journey-48356.herokuapp.com/api/stories/{story_id}
 
 ### Metrics
 Generic item of measurement during a unit time. A valid metric type is required to create.  
-Types are: `WordCount`
+
+|Type|Data Fields|
+|----|-----|
+|`WordCount`|`count`|
 
 ```bash
 curl -H "Authorization: Token token=exploreapollo" -H "Content-Type: application/json" -X POST -d \
