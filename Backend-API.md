@@ -45,7 +45,7 @@ https://hidden-journey-48356.herokuapp.com/api/stories/{story_id}
 ```
 
 ### Metrics
-Generic item of measurement during a unit time. A valid metric type is required to create.  
+Item of measurement during a unit time. A valid metric type is required to create.  
 
 |Type|Data Fields|
 |----|-----|
