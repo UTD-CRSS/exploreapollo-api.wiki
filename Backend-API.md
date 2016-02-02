@@ -3,7 +3,7 @@ Modifications require API token.
 
 
 #### Staging instance
-https://hidden-journey-48356.herokuapp.com  
+https://exploreapollo-api-staging.herokuapp.com  
 token: exploreapollo
 
 
@@ -34,14 +34,14 @@ token: exploreapollo
 ```bash
 curl -X POST -H "Content-Type: application/json" -H "Authorization: Token token=exploreapollo" -d \
 '{"title":"test story","description":"The story", "moment_ids": [1, "alarm-solving"]}' \
-https://hidden-journey-48356.herokuapp.com/api/stories
+https://exploreapollo-api-staging.herokuapp.com/api/stories
 ```
 
 #### Update Story
 ```bash
 curl -X PATCH -H "Content-Type: application/json" -H "Authorization: Token token=exploreapollo" -d \
 '{"title":"Updated story","description":"The story", "moment_ids": ["alarm-solving"]}' \
-https://hidden-journey-48356.herokuapp.com/api/stories/{story_id}
+https://exploreapollo-api-staging.herokuapp.com/api/stories/{story_id}
 ```
 
 ### Metrics
@@ -54,5 +54,5 @@ Item of measurement during a unit time. A valid metric type is required to creat
 ```bash
 curl -H "Authorization: Token token=exploreapollo" -H "Content-Type: application/json" -X POST -d \
 '{"type":"WordCount", "met_start":"21123", "met_end":"234532", "data":{"count":123}, "channel_id":"flight"}' \
-https://hidden-journey-48356.herokuapp.com/api/metrics
+https://exploreapollo-api-staging.herokuapp.com/api/metrics
 ```
