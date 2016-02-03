@@ -20,6 +20,7 @@ token: exploreapollo
 |`moments`|`title` `description` `met_start` `met_end`|`channel_ids` `story_ids`|
 |`metrics`|`type` `met_start` `met_end` `data`|`channel_id`|
 |`media`|`url` `title` `description` `caption` `alt_text`| `mission_id`|
+|`media_attachment`|`media_id` `met_start` `met_end`|`media_attachable_type` `media_attachable_id`|
 
 
 
