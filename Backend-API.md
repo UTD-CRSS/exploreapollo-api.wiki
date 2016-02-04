@@ -65,9 +65,9 @@ Media must be attached to a mission and contain a title and url.
 ```
 
 
-Once the media is loaded it can be attached to a channel. `media_attachable_type` is the type of object the media is being linked to, and `media_attachable_id` it id. 
- 
-**Ex:** link Media item with id 1 with Channel with id 3
+Once the media is loaded it can be attached to a channel. `media_attachable_type` is the type of object the media is being linked to, and `media_attachable_id` it id. Attachable types are: `Moment` `Channel`  
+
+Link Media item with id 1 with Channel with id 3
 ```json
 '{"media_id": 1, "media_attachable_type": "Channel", "media_attachable_id": 1}'
 
