@@ -54,26 +54,21 @@ Item of measurement during a unit time. A valid metric type is required to creat
 |`WordCount`|`count`|
 
 ```bash
-curl -H "Authorization: Token token=exploreapollo" -H "Content-Type: application/json" -X POST -d \
-'{"type":"WordCount", "met_start":"21123", "met_end":"234532", "data":{"count":123}, "channel_id":"flight"}' \
-https://exploreapollo-api-staging.herokuapp.com/api/metrics
+'{"type":"WordCount", "met_start":"21123", "met_end":"234532", "data":{"count":123}, "channel_id":"flight"}'
 ```
 
 ### Media
 Media must be attached to a mission and contain a title and url.
 
 ```bash
-curl -H "Authorization: Token token=exploreapollo" -H "Content-Type: application/json" -X POST -d \
-'{"url":"a_url", "title":"title", "mission_id":1}' \
-$SERVER/api/media
+'{"url":"a_url", "title":"title", "mission_id":1}'
 ```
 
 
 Once the media is loaded it can be attached to a channel. `media_attachable_type` is the type of object the media is being linked to, and `media_attachable_id` it id. 
  
 **Ex:** link Media item with id 1 with Channel with id 3
-```bash
-curl -H "Authorization: Token token=exploreapollo" -H "Content-Type: application/json" -X POST -d \
-'{"media_id": 1, "media_attachable_type": "Channel", "media_attachable_id": 1}' \
-$SERVER/api/media_attachments
+```json
+'{"media_id": 1, "media_attachable_type": "Channel", "media_attachable_id": 1}'
+
 ```
