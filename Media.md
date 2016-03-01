@@ -15,7 +15,7 @@ curl -X POST \
 -F "url=@NASA_logo.png" \
 -F "title=the title" \
 -F "mission_id=1" \
-$SERVER
+$SERVER/api/media
 ```
 
 #### Linking
