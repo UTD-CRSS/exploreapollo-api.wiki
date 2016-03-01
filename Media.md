@@ -1,4 +1,5 @@
-### Media
+Media is a generic model for containing media. By default a simple url is provided for linking. The Image type extends Media to provide Image upload functionality.
+
 Media must be attached to a mission and contain a title and url.
 
 ```bash
